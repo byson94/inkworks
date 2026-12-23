@@ -25,7 +25,28 @@ Retreating away are the tentacles of orange hue;
 Fading away from our gazing view.</p><p>Little did we know this is the nearing end;
 The eyes of heaven were the source of vision.
 Into the ocean does all light descend,
-Leaving us all in the worst position.</p>`,1);function g(e,o){r(o,!0),i(Symbol.for(`mdsvex.plugin_data`),{current:m});var s=h();t(3),a(e,s),n()}var _=e({default:()=>x,metadata:()=>v,plugin_data:()=>y}),v={title:`Silent Strings that Seldom Strike`,collection:`Green Poetry`,date:`2026-11-21`},y={page:{excerpt:`Falling strings hit the daring dome above, Knocking for someone it for long has known. I sharpen my ears with fresh flowing love, A gratitude for the kindness it had once shown.`,words:152,minutes:1}},b=o(`<p>Falling strings hit the daring dome above,
+Leaving us all in the worst position.</p>`,1);function g(e,o){r(o,!0),i(Symbol.for(`mdsvex.plugin_data`),{current:m});var s=h();t(3),a(e,s),n()}var _=e({default:()=>x,metadata:()=>v,plugin_data:()=>y}),v={title:`Lull a Bye`,collection:`Marginalia`,date:`2026-12-23`},y={page:{excerpt:`(sing it)`,words:205,minutes:2}},b=o(`<p><em>(sing it)</em></p><p>The moonlit lake is gently flowing,
+The stars of the night are swiftly glowing,
+The symphony of slumber is streaming,
+So just let your mind get to dreaming.</p><p>A lousy lie that had gone forsaken, 
+Led this man to lead you to this kin,
+A sorry I whisper you shall hear,
+A night this is, that is not to fear.</p><p>Sleep my child, you must, you must,
+The end is near and I'll let you rest,
+Forgive me for this sin I do,
+For I don't know what to do for you.</p><p>The sweetness that lay in that face,
+The holy one and his grace I trace,
+Oh how could I do this to you?
+Here I am left without a clue.</p><p>Not a dime I have for this night's stew,
+Nothing comes in this mans view,
+Forsaking you I thought of too,
+Yet the outcome's one with nothing new.</p><p>The bird that hummed the tune of love,
+Felt my axe strike from above,
+Cutting deep into the crust,
+Made the tree fall without its trust.</p><p>The quiet bird that remained so silent,
+Will now know things are not vibrant,
+Raising this old axe I prepare,
+To stop your sorrow with no repair.</p>`,1);function x(e,o){r(o,!0),i(Symbol.for(`mdsvex.plugin_data`),{current:y});var s=b();t(7),a(e,s),n()}var S=e({default:()=>E,metadata:()=>C,plugin_data:()=>w}),C={title:`Silent Strings that Seldom Strike`,collection:`Green Poetry`,date:`2026-11-21`},w={page:{excerpt:`Falling strings hit the daring dome above, Knocking for someone it for long has known. I sharpen my ears with fresh flowing love, A gratitude for the kindness it had once shown.`,words:152,minutes:1}},T=o(`<p>Falling strings hit the daring dome above,
 Knocking for someone it for long has known.
 I sharpen my ears with fresh flowing love,
 A gratitude for the kindness it had once shown.</p><p>Back when I had no dime to spare,
@@ -40,4 +61,4 @@ It revealed a path that lay afar;
 That I walked across with an open eye.</p><p>Now I close my eyes in precious peace,
 One gifted to me by the path unveiled,
 With a penny and a shelter to my name;
-I rest hearing the beats begin.</p>`,1);function x(e,o){r(o,!0),i(Symbol.for(`mdsvex.plugin_data`),{current:y});var s=b();t(4),a(e,s),n()}export{f as n,s as r,_ as t};
+I rest hearing the beats begin.</p>`,1);function E(e,o){r(o,!0),i(Symbol.for(`mdsvex.plugin_data`),{current:w});var s=T();t(4),a(e,s),n()}export{s as i,_ as n,f as r,S as t};
