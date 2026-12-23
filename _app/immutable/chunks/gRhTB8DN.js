@@ -1,6 +1,6 @@
 var e=`---
 title: Lull a Bye
-collection: Dark
+collection: Macabre
 date: 2026-12-23
 ---
 
