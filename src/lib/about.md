@@ -4,7 +4,7 @@
 
 Hi, I'm Nilay. I write poems and novels. I enjoy writing, because I get to build an imaginary world and let stories play 
 out, that otherwise would not have been possible in real life. Outside writing, I am into programming, mathematics, 
-philosophy, and chess.
+and chess.
 
 See my developer portfolio at: [byson94.is-a.dev](https://byson94.is-a.dev)
 
