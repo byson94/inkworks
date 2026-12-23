@@ -25,7 +25,7 @@ Retreating away are the tentacles of orange hue;
 Fading away from our gazing view.</p><p>Little did we know this is the nearing end;
 The eyes of heaven were the source of vision.
 Into the ocean does all light descend,
-Leaving us all in the worst position.</p>`,1);function g(e,o){r(o,!0),i(Symbol.for(`mdsvex.plugin_data`),{current:m});var s=h();t(3),a(e,s),n()}var _=e({default:()=>x,metadata:()=>v,plugin_data:()=>y}),v={title:`Lull a Bye`,collection:`Marginalia`,date:`2026-12-23`},y={page:{excerpt:`(sing it)`,words:205,minutes:2}},b=o(`<p><em>(sing it)</em></p><p>The moonlit lake is gently flowing,
+Leaving us all in the worst position.</p>`,1);function g(e,o){r(o,!0),i(Symbol.for(`mdsvex.plugin_data`),{current:m});var s=h();t(3),a(e,s),n()}var _=e({default:()=>x,metadata:()=>v,plugin_data:()=>y}),v={title:`Lull a Bye`,collection:`Dark`,date:`2026-12-23`},y={page:{excerpt:`(sing it)`,words:205,minutes:2}},b=o(`<p><em>(sing it)</em></p><p>The moonlit lake is gently flowing,
 The stars of the night are swiftly glowing,
 The symphony of slumber is streaming,
 So just let your mind get to dreaming.</p><p>A lousy lie that had gone forsaken, 

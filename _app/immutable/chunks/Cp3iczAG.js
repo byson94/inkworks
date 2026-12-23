@@ -1,6 +1,6 @@
 var e=`---
 title: Lull a Bye
-collection: Marginalia
+collection: Dark
 date: 2026-12-23
 ---
 
